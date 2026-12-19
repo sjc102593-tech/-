@@ -1,0 +1,9 @@
+{
+  "season_label": "WINTER SEASON",
+  "items": [
+    { "image": "dessert1.jpg", "name": "딸기 생크림 케이크", "sub": "Strawberry Cream Cake" },
+    { "image": "dessert2.jpg", "name": "말차 밤 몽블랑", "sub": "Matcha Chestnut Mont Blanc" },
+    { "image": "dessert3.jpg", "name": "뱅쇼 쇼콜라 타르트", "sub": "Vin Chaud Chocolat Tart" }
+  ],
+  "cta": "지금 프로필 링크에서 예약하세요"
+}
